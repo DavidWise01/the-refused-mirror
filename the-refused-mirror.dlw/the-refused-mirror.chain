@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1861
+slug  : the-refused-mirror
+seal  : 2af630f51a22557f630b66c336c4e97039ff3c2ca4f8be4a0702a346cc95a400
+prev  : fd99af2ac37a6aef7476500320d8ff4971bd809298b2abdea643962f76c108d0
+link  : e16f4fc7a85a59d68687fedc3237853b9221087a07312dcbf79735389d89df12
+head  : 2d8d7d8d1998f4e23d502bc33c819279c4fbb204193c8ef08dec35e9df028ca0
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
